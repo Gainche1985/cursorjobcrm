@@ -1,0 +1,11 @@
+You are helping a non-developer Growth Marketer (B2B) build a tiny local tool.
+Tech: Python 3.11+ + Streamlit.
+Goals:
+- Single-file app (app.py) + requirements.txt + README.md
+- Simple, robust, minimal dependencies
+- UI text in French
+Features:
+- CRUD-like table from CSV (applications.csv)
+- Message generator (LinkedIn invite note + follow-up email) using templates (no external APIs)
+- KPIs: response_rate, avg_days_to_reply, follow_up_rate
+Output must run with: streamlit run app.py
