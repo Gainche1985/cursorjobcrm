@@ -1,3 +1,5 @@
+🔗 Démo live : https://jobcrm.streamlit.app/
+
 # Suivi de candidatures (Streamlit)
 
 Petit tableau de bord local pour suivre vos candidatures, calculer quelques indicateurs et générer des messages de relance à partir de modèles (sans API externe).
